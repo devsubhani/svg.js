@@ -26,12 +26,12 @@
       "web": "https://svgdotjs.github.io/"
     },
     {
-      "name": "Alex Ewerlöf",
+      "name": "Alex Ewerl\u00f6f",
       "email": "alex@userpixel.com",
       "web": "http://www.ewerlof.name"
     },
     {
-      "name": "Ulrich-Matthias Schäfer",
+      "name": "Ulrich-Matthias Sch\u00e4fer",
       "email": "ulima.ums@googlemail.com"
     },
     {
@@ -54,8 +54,8 @@
   "license": "MIT",
   "typings": "./svg.js.d.ts",
   "scripts": {
-    "build": "gulp",
-    "build:test": "gulp unify",
+    "build": "node init && gulp",
+    "build:test": "node init && gulp unify",
     "test": "karma start .config/karma.conf.js --single-run",
     "test:quick": "karma start .config/karma.quick.js",
     "lint": "standard --verbose | snazzy"
