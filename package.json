@@ -26,12 +26,12 @@
       "web": "https://svgdotjs.github.io/"
     },
     {
-      "name": "Alex Ewerlöf",
+      "name": "Alex Ewerl\u00f6f",
       "email": "alex@userpixel.com",
       "web": "http://www.ewerlof.name"
     },
     {
-      "name": "Ulrich-Matthias Schäfer",
+      "name": "Ulrich-Matthias Sch\u00e4fer",
       "email": "ulima.ums@googlemail.com"
     },
     {
@@ -54,14 +54,14 @@
   "license": "MIT",
   "typings": "./svg.js.d.ts",
   "scripts": {
-    "build": "npm run fix && npm run rollup",
+    "build": "node init && npm run fix && npm run rollup",
     "fix": "npx eslint ./src --fix",
     "lint": "eslint ./src",
     "rollup": "rollup -c .config/rollup.config.js",
     "server": "npx http-server ./ -d",
     "test": "npx karma start .config/karma.conf.js",
     "test:ci": "karma start .config/karma.conf.saucelabs.js",
-    "build:polyfills": "npx rollup -c .config/rollup.polyfills.js"
+    "build:polyfills": "node init && npx rollup -c .config/rollup.polyfills.js"
   },
   "devDependencies": {
     "@babel/core": "^7.1.2",
@@ -69,6 +69,7 @@
     "@babel/plugin-transform-runtime": "^7.1.0",
     "@babel/polyfill": "^7.0.0",
     "@babel/preset-env": "^7.1.0",
+    "@target/custom-event-polyfill": "github:Adobe-Marketing-Cloud/custom-event-polyfill",
     "babel-eslint": "^10.0.1",
     "core-js": "^2.5.7",
     "coveralls": "^3.0.2",
