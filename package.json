@@ -1,6 +1,6 @@
 {
   "name": "svg.js",
-  "version": "2.7.0",
+  "version": "2.7.1",
   "description": "A lightweight library for manipulating and animating SVG.",
   "url": "https://svgdotjs.github.io/",
   "homepage": "https://svgdotjs.github.io/",
@@ -26,11 +26,11 @@
       "web": "https://svgdotjs.github.io/"
     },
     {
-      "name": "Ulrich-Matthias Schäfer",
+      "name": "Ulrich-Matthias Sch\u00e4fer",
       "email": "ulima.ums@googlemail.com"
     },
     {
-      "name": "Rémi Tétreault",
+      "name": "R\u00e9mi T\u00e9treault",
       "web": "https://github.com/RmiTtro"
     },
     {
@@ -53,8 +53,8 @@
   "license": "MIT",
   "typings": "./svg.js.d.ts",
   "scripts": {
-    "build": "gulp",
-    "build:test": "gulp unify",
+    "build": "node init && gulp",
+    "build:test": "node init && gulp unify",
     "test": "karma start .config/karma.conf.js --single-run",
     "test:quick": "karma start .config/karma.quick.js"
   },
