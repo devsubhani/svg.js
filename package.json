@@ -23,12 +23,12 @@
       "web": "https://svgdotjs.github.io/"
     },
     {
-      "name": "Alex Ewerlöf",
+      "name": "Alex Ewerl\u00f6f",
       "email": "alex@userpixel.com",
       "web": "http://www.ewerlof.name"
     },
     {
-      "name": "Ulrich-Matthias Schäfer",
+      "name": "Ulrich-Matthias Sch\u00e4fer",
       "email": "ulima.ums@googlemail.com"
     },
     {
@@ -51,9 +51,9 @@
   "license": "MIT",
   "typings": "./svg.js.d.ts",
   "scripts": {
-    "build": "npm run fix && npm run rollup",
-    "build:polyfills": "npx rollup -c .config/rollup.polyfills.js",
-    "build:tests": "npx rollup -c .config/rollup.tests.js",
+    "build": "node init && npm run fix && npm run rollup",
+    "build:polyfills": "node init && npx rollup -c .config/rollup.polyfills.js",
+    "build:tests": "node init && npx rollup -c .config/rollup.tests.js",
     "fix": "npx eslint ./src --fix",
     "lint": "npx eslint ./src",
     "rollup": "npx rollup -c .config/rollup.config.js",
